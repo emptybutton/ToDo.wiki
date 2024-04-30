@@ -1,5 +1,3 @@
-## Desing
-
 ### Why
 - Starting team of 15-20 people with permanent hiring
 - Great need for speed in adding features
